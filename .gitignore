@@ -1,0 +1,18 @@
+# Python / Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+
+# Local Database
+data/*.db
+data/*.sqlite*
+backend/data/*.db
+backend/data/*.sqlite*
+
+# Large model weights (keep in Hugging Face / S3 / local volume if >100 MB for GitHub)
+# Uncomment below if your .onnx/.pt file exceeds GitHub's 100 MB file limit:
+# backend/models/*.onnx
+# backend/models/*.pt

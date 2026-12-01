@@ -1,0 +1,16 @@
+services:
+  agritech-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agritech-backend
+    ports:
+      - "8000:7860"
+    env_file:
+      - .env
+    environment:
+      - PORT=7860
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    restart: unless-stopped

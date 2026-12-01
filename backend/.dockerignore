@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+data/*.db
+data/*.sqlite*
+.git/
+tests/
+
+# Keep only the ONNX model + labels — exclude large training artifacts
+models/best.pt
+models/best.pt.zip
+models/args.yaml
+models/results.csv
+models/labels.jpg.jpeg
